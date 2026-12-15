@@ -1,4 +1,4 @@
-const CACHE = "naememo-v39-13";
+const CACHE = "naememo-v39-14";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
@@ -31,3 +31,4 @@ self.addEventListener("fetch", event => {
 
   event.respondWith(cachedResponse().then(cached => cached || fetch(request)));
 });
+
